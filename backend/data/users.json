@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1768311940651,
+    "username": "admin",
+    "password": "$2b$10$Uq/ssbGmYSKQFlAt.wDQTe4repDuPec2BaSNr5TAZtwNGRTH0Apv.",
+    "role": "admin"
+  },
+  {
+    "id": 1768324596878,
+    "username": "TAYGA",
+    "password": "$2b$10$WsxgXlyH8PhBw21Znp2TyuQzaLYJ5abN7YVz2px73QjT8Ti2GFu0O",
+    "role": "user"
+  }
+]

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+
+  <form id="loginForm"
+    class="bg-white p-6 rounded shadow w-80 space-y-4">
+
+    <h2 class="text-2xl font-bold text-center">Login</h2>
+
+    <input id="loginUsername"
+      type="text"
+      placeholder="Username"
+      class="w-full border p-2 rounded"
+      required>
+
+    <input id="loginPassword"
+      type="password"
+      placeholder="Password"
+      class="w-full border p-2 rounded"
+      required>
+
+    <p id="loginError" class="text-red-500 text-sm hidden"></p>
+
+    <button
+      class="w-full bg-black text-white py-2 rounded">
+      Login
+    </button>
+
+    <a href="index.html" class="block text-center text-sm text-gray-500">
+      Back to shop
+    </a>
+  </form>
+
+  <script src="js/login.js"></script>
+</body>
+</html>
